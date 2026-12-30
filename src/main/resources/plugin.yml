@@ -1,0 +1,7 @@
+name: RankedSMPXDropFix
+version: 1.0.0
+main: dev.zyphervision.rankedsmpxdropfix.DropFixPlugin
+api-version: '1.21'
+depend:
+  - RankedSMPX
+description: Restores the Hierarchy Hammer on death and places death drops at the exact death location. Does not alter weapon-kill handling.
