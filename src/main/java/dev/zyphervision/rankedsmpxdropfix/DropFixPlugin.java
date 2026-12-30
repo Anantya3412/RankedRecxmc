@@ -1,4 +1,3 @@
-\
 package dev.zyphervision.rankedsmpxdropfix;
 
 import org.bukkit.Bukkit;
